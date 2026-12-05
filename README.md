@@ -1,4 +1,4 @@
-# Hi, I'm Nicola Sirotti!
+# Hi, I'm Nicola!
 
 Diplomato al liceo scientifico (100/100), in anno sabbatico prima dell'università (matematica). Costruisco modelli quantitativi e verifico se i risultati reggono, anche quando non mi danno ragione.
 
